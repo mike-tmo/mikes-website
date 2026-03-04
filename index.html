@@ -1,0 +1,255 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;Bloom Valencia Tours&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">html { scroll-behavior: smooth; }</p>
+<p class="p2"><br></p>
+<p class="p1">body {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-family: 'Segoe UI', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: linear-gradient(135deg, #ffd27f, #ff914d, #ff6a3d);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background-size: 400% 400%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>animation: glow 14s ease infinite;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: #4a2c1a;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">@keyframes glow {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>0% {background-position: 0% 50%;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>50% {background-position: 100% 50%;}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>100% {background-position: 0% 50%;}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">nav {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: rgba(255,255,255,0.95);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 15px 40px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>box-shadow: 0 4px 20px rgba(0,0,0,0.08);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>z-index: 1000;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.logo { font-weight: bold; font-size: 22px; color: #d35400; }</p>
+<p class="p2"><br></p>
+<p class="p1">.menu { list-style: none; display: flex; gap: 25px; }</p>
+<p class="p2"><br></p>
+<p class="p1">.menu li { position: relative; }</p>
+<p class="p2"><br></p>
+<p class="p1">.menu a {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: #4a2c1a;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 500;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.dropdown {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>top: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 10px 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>min-width: 220px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>box-shadow: 0 15px 35px rgba(0,0,0,0.1);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.dropdown a {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 10px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: #d35400;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.menu li:hover .dropdown { display: block; }</p>
+<p class="p2"><br></p>
+<p class="p1">header {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 180px 20px 120px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: white;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">header h1 { font-size: 46px; }</p>
+<p class="p2"><br></p>
+<p class="p1">.btn {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 14px 30px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: #d35400;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: bold;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">section {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 90px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>max-width: 1100px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: auto;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.card {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: rgba(255,255,255,0.95);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 35px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-bottom: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>box-shadow: 0 20px 40px rgba(0,0,0,0.08);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.price {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: #d35400;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.availability {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #ffe6cc;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 500;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.button-row a {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: 10px 10px 0 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 10px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: bold;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.whatsapp { background: #25D366; color: white; }</p>
+<p class="p2"><br></p>
+<p class="p1">.book { background: #d35400; color: white; }</p>
+<p class="p2"><br></p>
+<p class="p1">.gallery img {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 15px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">form input, form textarea {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-bottom: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: 1px solid #ccc;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">form button {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #d35400;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 12px 25px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>cursor: pointer;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">footer {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: rgba(255,255,255,0.95);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">@media(max-width:768px){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>nav { flex-direction: column; align-items: flex-start; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.menu { flex-direction: column; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dropdown { position: static; box-shadow: none; }</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="logo"&gt;Valencia Sun &amp; Culture&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;ul class="menu"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#home"&gt;Home&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#tours"&gt;Tours ▾&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="dropdown"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#tapas"&gt;Tapas &amp; Paella&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#albufera"&gt;Bike &amp; Boat Albufera&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;li&gt;&lt;a href="#contact"&gt;Book&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/ul&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;header id="home"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1&gt;Fun &amp; Educational Cultural Adventures in Valencia&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;Authentic tapas, paella traditions, Mediterranean cycling and nature experiences in small groups.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;a href="#tours" class="btn"&gt;Explore Tours&lt;/a&gt;</p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="tours"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card" id="tapas"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;Tapas &amp; Paella Tour&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;Discover Valencia through flavors — explore the Central Market, taste tapas, and learn the true story behind authentic paella.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="price"&gt;From €55&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="availability"&gt;Available: Wednesday – Friday&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="button-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;a href="https://wa.me/17176459295" class="whatsapp"&gt;WhatsApp&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;a href="https://tourmeout.com/activity/tapas-and-paella-tour-valencia/" class="book"&gt;Book &amp; Pay Online&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="gallery"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="<a href="https://tourmeout.com/wp-content/uploads/2025/11/6_Vlc-Tapas-Tour.jpg">6_Vlc-Tapas-Tour.jpg</a>"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card" id="albufera"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;Bike &amp; Boat Tour Albufera – A Rice Paradise&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;Cycle through Turia Gardens and rice fields before enjoying a peaceful boat ride inside Albufera Natural Park.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="price"&gt;From €75&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="availability"&gt;Available: Saturday&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="button-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;a href="https://wa.me/17176459295" class="whatsapp"&gt;WhatsApp&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;a href="https://tourmeout.com/activity/bike-boat-tour-albufera-valencia/" class="book"&gt;Book &amp; Pay Online&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="gallery"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;img src="<a href="https://tourmeout.com/wp-content/uploads/2025/04/albufera-valencia.jpg">albufera-valencia.jpg</a>&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section id="contact"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h2&gt;Request Private or Custom Booking&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;form action="mailto:michael@tmo.com.es" method="POST" enctype="text/plain"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;input type="text" name="Name" placeholder="Your Name" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;input type="email" name="Email" placeholder="Your Email" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;textarea name="Message" placeholder="Which tour and date are you interested in?" required&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button type="submit"&gt;Send Booking Request&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/form&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>Small-group, sustainable experiences supporting local culture &amp; nature 🌿 <span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">  </span>© 2026 Valencia Sun &amp; Culture Tours</p>
+<p class="p1">&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
